@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Laurindo Oficina Mecânica">
+  <circle cx="100" cy="100" r="100" fill="#111111"/>
+  <circle cx="100" cy="100" r="91" fill="none" stroke="#F4F1EA" stroke-width="2"/>
+  <path id="arc24" fill="none" d="M42 86 A68 68 0 0 1 158 86"/>
+  <text fill="#E8B000" font-family="Arial Black, Helvetica, sans-serif" font-size="15" letter-spacing="5">
+    <textPath href="#arc24" startOffset="50%" text-anchor="middle">24H</textPath>
+  </text>
+  <!-- L: wrench jaw on the stem, towing hook on the foot -->
+  <g fill="none" stroke="#F4F1EA" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="12" d="M76 62 v86 h50"/>
+    <path stroke-width="9" d="M64 50 h18 c14 0 14 24 0 24 H70"/>
+    <path stroke-width="10" d="M126 148 c18 0 26 16 12 28"/>
+  </g>
+  <circle cx="138" cy="176" r="5" fill="#E8B000"/>
+</svg>
