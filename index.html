@@ -3,41 +3,77 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Laurindo — Guincho 24h e oficina mecânica em Curitiba</title>
+    <title>Gráfica Direta | Gráfica no Santo Antônio, Porto Alegre</title>
     <meta
       name="description"
-      content="Guincho 24 horas e reparo de carros no Pilarzinho, Curitiba. Preço justo, oficina completa e pátio. Chame no WhatsApp."
+      content="Gráfica no Santo Antônio, Porto Alegre. Cartões, panfletos, banners e mais. Peça orçamento no WhatsApp."
     />
+    <meta property="og:title" content="Gráfica Direta | Gráfica no Santo Antônio, Porto Alegre" />
+    <meta
+      property="og:description"
+      content="Impressos de qualidade, sem complicação. Peça seu orçamento pelo WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="./assets/hero-mockup.jpg" />
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Gráfica Direta",
+        "image": "./assets/hero-mockup.jpg",
+        "telephone": "+5551993654344",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R. Padre Antônio Vieira, 370",
+          "addressLocality": "Porto Alegre",
+          "addressRegion": "RS",
+          "postalCode": "90640-060",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -30.061285,
+          "longitude": -51.202984
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "58",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Porto Alegre"
+        }
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 
     <header class="nav">
-      <a class="brand" href="#topo" aria-label="Laurindo Oficina Mecânica">
-        <img class="brand__mark" src="./assets/logo-mark.svg" alt="" width="48" height="48" />
-        <span class="brand__text">
-          <strong>LAURINDO</strong>
-          <span>Oficina Mecânica</span>
-        </span>
+      <a class="brand" href="#topo">
+        <img src="./assets/logo.svg" alt="" width="40" height="40" />
+        <span>Gráfica Direta</span>
       </a>
       <nav class="nav__links" aria-label="Seções">
         <a href="#servicos">Serviços</a>
-        <a href="#oficina">Oficina</a>
-        <a href="#prova">Avaliações</a>
-        <a href="#onde">Onde estamos</a>
+        <a href="#galeria">Trabalhos</a>
+        <a href="#local">Onde estamos</a>
       </nav>
-      <a class="nav__badge" href="#guincho">Guincho 24h</a>
       <a
-        class="nav__wa"
-        href="https://wa.me/5541999537491?text=Ol%C3%A1%2C%20Laurindo%21%20Preciso%20de%20guincho%2024h."
+        class="btn btn--wa btn--sm"
+        href="https://wa.me/5551993654344?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -47,274 +83,357 @@
 
     <main id="conteudo">
       <section class="hero" id="topo">
-        <div class="hero__media" aria-hidden="true">
-          <img
-            class="hero__photo"
-            src="./assets/oficina.jpg"
-            alt=""
-            width="1920"
-            height="1280"
-          />
-          <div class="hero__shade"></div>
-        </div>
-
-        <div class="hero__inner">
-          <p class="hero__place">
-            <span class="hero__dot" aria-hidden="true"></span>
-            Pilarzinho · Curitiba, PR
+        <div class="hero__copy">
+          <p class="eyebrow">Gráfica Direta</p>
+          <h1>Impressos de qualidade, sem complicação</h1>
+          <p class="lead">
+            Cartões, panfletos, banners e muito mais no bairro Santo Antônio. Peça seu
+            orçamento pelo WhatsApp.
           </p>
-          <h1 class="hero__title">
-            Parou na rua?<br />
-            A gente busca.<br />
-            Precisa de oficina?<br />
-            <span>A gente conserta.</span>
-          </h1>
-          <p class="hero__sub">
-            Guincho 24 horas e reparo honesto no Pilarzinho. Preço justo, mecânica completa
-            e pátio para guardar o veículo — do resgate à entrega.
-          </p>
-          <ul class="chips">
-            <li>Guincho 24h</li>
-            <li>Mecânica</li>
-            <li>Pilarzinho</li>
-          </ul>
-          <div class="cta">
+          <div class="hero__actions">
             <a
-              class="btn btn--amber"
-              href="https://wa.me/5541999537491?text=Ol%C3%A1%2C%20Laurindo%21%20Preciso%20de%20guincho%2024h."
+              class="btn btn--wa"
+              href="https://wa.me/5551993654344?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
               target="_blank"
               rel="noopener noreferrer"
             >
-              Chamar guincho 24h
+              Pedir orçamento no WhatsApp
             </a>
-            <a
-              class="btn btn--ghost"
-              href="https://wa.me/5541999537491?text=Ol%C3%A1%2C%20Laurindo%21%20Quero%20agendar%20reparo%20na%20oficina."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Agendar reparo
-            </a>
+            <p class="badge" aria-label="Nota 4,9 no Google com 58 avaliações">
+              <span class="badge__stars" aria-hidden="true">★★★★★</span>
+              Nota 4,9 no Google
+              <span class="badge__count">58 avaliações</span>
+            </p>
           </div>
-          <p class="hero__hint">Resposta no WhatsApp · (41) 99953-7491</p>
         </div>
+        <figure class="hero__media">
+          <img
+            src="./assets/hero-mockup.jpg"
+            alt="Mockup de cartões, panfletos e adesivos impressos"
+            width="1200"
+            height="900"
+          />
+          <figcaption>Placeholder — trocar pela foto real da gráfica</figcaption>
+        </figure>
       </section>
 
-      <section class="split" id="servicos">
-        <article class="pillar" id="guincho">
-          <img src="./assets/guincho.jpg" alt="" width="1600" height="1067" />
-          <div class="pillar__body">
-            <p class="kicker kicker--amber">Emergência</p>
-            <h2>Guincho 24h</h2>
-            <p>
-              Carro parado, pane, acidente ou difícil acesso: a Laurindo busca em Curitiba
-              e região, qualquer hora. Transportamos carro, van, embarcação, empilhadeira
-              e caminhão 3/4 — com pátio para guarda.
-            </p>
-            <ul>
-              <li>Atendimento de madrugada, fim de semana e feriado</li>
-              <li>Leva até a nossa oficina ou o destino que você indicar</li>
-              <li>Pátio para deixar o veículo em segurança</li>
-            </ul>
+      <section class="section" id="servicos">
+        <div class="wrap">
+          <p class="kicker">O que imprimimos</p>
+          <h2>Serviços</h2>
+          <p class="section__intro">Exemplos pra você conferir.</p>
+          <ul class="cards">
+            <li class="card">
+              <span class="icon icon--magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="6" width="18" height="12" rx="1.5" />
+                  <circle cx="8" cy="12" r="2" />
+                  <path d="M12 10h7M12 14h5" />
+                </svg>
+              </span>
+              <h3>Cartão de visita</h3>
+              <p>Cartão para apresentar você ou sua empresa, no papel e no formato que combinarmos.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M7 4h10l3 4v12H4V8l3-4z" />
+                  <path d="M4 8h16" />
+                </svg>
+              </span>
+              <h3>Panfletos e folders</h3>
+              <p>Material para divulgação na rua, no balcão ou em eventos.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--yellow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 6h16v12H4z" />
+                  <path d="M4 10h16" />
+                </svg>
+              </span>
+              <h3>Banners e lonas</h3>
+              <p>Para fachada, evento ou promoção. Tamanho e acabamento combinados no WhatsApp.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="7" />
+                  <circle cx="12" cy="12" r="2" />
+                </svg>
+              </span>
+              <h3>Adesivos e etiquetas</h3>
+              <p>Adesivo recortado, etiqueta para produto ou identificação.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 4h9l3 3v13H6z" />
+                  <path d="M15 4v4h4" />
+                </svg>
+              </span>
+              <h3>Convites</h3>
+              <p>Convite para festa, casamento ou evento da empresa.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--yellow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 5h14v14H5z" />
+                  <path d="M8 9h8M8 13h6" />
+                </svg>
+              </span>
+              <h3>Cardápios</h3>
+              <p>Cardápio para restaurante, bar ou delivery, fácil de atualizar.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M7 4h10v16H7z" />
+                  <path d="M10 8h4M10 12h4M10 16h3" />
+                </svg>
+              </span>
+              <h3>Impressão de documentos</h3>
+              <p>Apostila, relatório, trabalho da faculdade ou material do escritório.</p>
+            </li>
+            <li class="card">
+              <span class="icon icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 5h12v14H6z" />
+                  <path d="M9 5v14" />
+                </svg>
+              </span>
+              <h3>Encadernação</h3>
+              <p>Espiral, capa e acabamento para deixar o material junto e organizado.</p>
+            </li>
+          </ul>
+          <div class="cards-cta">
             <a
-              class="btn btn--amber"
-              href="https://wa.me/5541999537491?text=Ol%C3%A1%2C%20Laurindo%21%20Preciso%20de%20guincho%2024h."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Chamar agora
-            </a>
-          </div>
-        </article>
-
-        <article class="pillar" id="oficina">
-          <img src="./assets/reparo.jpg" alt="" width="1600" height="1067" />
-          <div class="pillar__body">
-            <p class="kicker">Oficina</p>
-            <h2>Reparo de carros</h2>
-            <p>
-              Mecânica geral com diagnóstico claro e orçamento antes de mexer. Nacionais
-              e importados. O mesmo time que te resgata na rua deixa o carro pronto para
-              rodar.
-            </p>
-            <ul>
-              <li>Diagnóstico eletrônico e injeção</li>
-              <li>Freios, suspensão, óleo, filtros e arrefecimento</li>
-              <li>Câmbio, cabeçote, limpeza de bicos e carburador</li>
-            </ul>
-            <a
-              class="btn btn--solid"
-              href="https://wa.me/5541999537491?text=Ol%C3%A1%2C%20Laurindo%21%20Quero%20agendar%20reparo%20na%20oficina."
+              class="btn btn--wa"
+              href="https://wa.me/5551993654344?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
               target="_blank"
               rel="noopener noreferrer"
             >
               Pedir orçamento
             </a>
           </div>
-        </article>
+        </div>
       </section>
 
-      <section class="services">
+      <section class="section section--tint" id="porque">
         <div class="wrap">
-          <p class="kicker">O que fazemos</p>
-          <h2 class="section-title">Oficina completa no Pilarzinho</h2>
-          <ul class="grid">
+          <p class="kicker">Por que a gente</p>
+          <h2>Por que a Gráfica Direta</h2>
+          <ul class="benefits">
             <li>
-              <strong>Diagnóstico eletrônico</strong>
-              <span>Acha o defeito antes de trocar peça à toa.</span>
+              <span class="dot" aria-hidden="true"></span>
+              <div>
+                <h3>Atendimento próximo</h3>
+                <p>Você fala direto com a gráfica. Sem fila de formulário e sem papo enrolado.</p>
+              </div>
             </li>
             <li>
-              <strong>Injeção e bicos</strong>
-              <span>Limpeza de bicos, cabos, velas e carburador.</span>
+              <span class="dot dot--cyan" aria-hidden="true"></span>
+              <div>
+                <h3>Bom acabamento</h3>
+                <p>Cuidamos do corte, da cor e do toque do papel para o material sair apresentável.</p>
+              </div>
             </li>
             <li>
-              <strong>Freios e suspensão</strong>
-              <span>Segurança no pedal e no chão de Curitiba.</span>
+              <span class="dot dot--yellow" aria-hidden="true"></span>
+              <div>
+                <h3>Orçamento rápido no WhatsApp</h3>
+                <p>Manda a ideia ou o arquivo e a gente responde por lá, no mesmo canal.</p>
+              </div>
             </li>
             <li>
-              <strong>Troca de óleo e filtros</strong>
-              <span>Manutenção de rotina, no prazo combinado.</span>
-            </li>
-            <li>
-              <strong>Arrefecimento</strong>
-              <span>Radiador, mangueiras e motor sem superaquecer.</span>
-            </li>
-            <li>
-              <strong>Câmbio e cabeçote</strong>
-              <span>Serviço pesado com mão de obra qualificada.</span>
+              <span class="dot" aria-hidden="true"></span>
+              <div>
+                <h3>Fácil de achar no Santo Antônio</h3>
+                <p>Estamos na Rua Padre Antônio Vieira, 370. Dá para retirar o material sem complicação.</p>
+              </div>
             </li>
           </ul>
         </div>
       </section>
 
-      <section class="proof" id="prova">
+      <section class="section" id="galeria">
         <div class="wrap">
-          <div class="proof__score">
-            <p class="kicker kicker--amber">Google</p>
-            <p class="proof__num">4,9</p>
-            <p class="proof__stars" aria-hidden="true">★★★★★</p>
-            <p>24 avaliações · oficina e guincho</p>
-          </div>
-          <ul class="quotes">
+          <p class="kicker">Trabalhos</p>
+          <h2>Galeria</h2>
+          <p class="section__intro">Placeholders para trocar pelas fotos reais dos trabalhos.</p>
+          <ul class="gallery">
             <li>
-              <blockquote>
-                “Atendimento muito bom. Qualidade do serviço ótimo e preço justo.”
-              </blockquote>
-              <cite>Google</cite>
+              <img src="./assets/galeria-1.jpg" alt="Placeholder: cartões de visita impressos" width="800" height="600" loading="lazy" />
+              <span>Cartões [placeholder]</span>
             </li>
             <li>
-              <blockquote>
-                “Ótima, super atencioso. Foi me resgatar às 22h, levou o carro pra oficina
-                e resolveu super rápido.”
-              </blockquote>
-              <cite>W. N. · Google</cite>
+              <img src="./assets/galeria-2.jpg" alt="Placeholder: panfletos e folders" width="800" height="600" loading="lazy" />
+              <span>Panfletos [placeholder]</span>
             </li>
             <li>
-              <blockquote>
-                “Profissionais de primeira. Sempre que precisei estavam prontos — tanto na
-                oficina quanto no guincho.”
-              </blockquote>
-              <cite>E. S. · Google</cite>
+              <img src="./assets/galeria-3.jpg" alt="Placeholder: banner e lona" width="800" height="600" loading="lazy" />
+              <span>Banners [placeholder]</span>
+            </li>
+            <li>
+              <img src="./assets/galeria-4.jpg" alt="Placeholder: adesivos e etiquetas" width="800" height="600" loading="lazy" />
+              <span>Adesivos [placeholder]</span>
+            </li>
+            <li>
+              <img src="./assets/galeria-5.jpg" alt="Placeholder: convites impressos" width="800" height="600" loading="lazy" />
+              <span>Convites [placeholder]</span>
+            </li>
+            <li>
+              <img src="./assets/galeria-6.jpg" alt="Placeholder: cardápios e encadernação" width="800" height="600" loading="lazy" />
+              <span>Cardápios [placeholder]</span>
             </li>
           </ul>
         </div>
       </section>
 
-      <section class="steps">
+      <section class="section section--tint" id="depoimentos">
         <div class="wrap">
-          <p class="kicker">Como chamar</p>
-          <h2 class="section-title">WhatsApp. A gente resolve.</h2>
-          <ol class="steps__list">
+          <p class="kicker">Google</p>
+          <h2>O que o pessoal fala</h2>
+          <p class="section__intro">
+            Nota <strong>4,9</strong> com <strong>58 avaliações</strong> no Google. Cole aqui as avaliações reais.
+          </p>
+          <ul class="reviews">
+            <li class="review">
+              <div class="review__head">
+                <span class="review__avatar" aria-hidden="true">G</span>
+                <div>
+                  <p class="review__name">[colar avaliação real]</p>
+                  <p class="review__meta">Google</p>
+                </div>
+              </div>
+              <p class="stars" aria-label="5 estrelas">★★★★★</p>
+              <p class="review__text">[colar avaliação real]</p>
+            </li>
+            <li class="review">
+              <div class="review__head">
+                <span class="review__avatar" aria-hidden="true">G</span>
+                <div>
+                  <p class="review__name">[colar avaliação real]</p>
+                  <p class="review__meta">Google</p>
+                </div>
+              </div>
+              <p class="stars" aria-label="5 estrelas">★★★★★</p>
+              <p class="review__text">[colar avaliação real]</p>
+            </li>
+            <li class="review">
+              <div class="review__head">
+                <span class="review__avatar" aria-hidden="true">G</span>
+                <div>
+                  <p class="review__name">[colar avaliação real]</p>
+                  <p class="review__meta">Google</p>
+                </div>
+              </div>
+              <p class="stars" aria-label="5 estrelas">★★★★★</p>
+              <p class="review__text">[colar avaliação real]</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="como">
+        <div class="wrap">
+          <p class="kicker">Passo a passo</p>
+          <h2>Como funciona</h2>
+          <ol class="steps">
             <li>
               <span>1</span>
-              <strong>Manda mensagem</strong>
-              <p>Local, o que aconteceu, se precisa de guincho ou de oficina.</p>
+              <h3>Mande sua ideia ou arquivo no WhatsApp</h3>
+              <p>Foto, PDF, medida ou só uma descrição. A gente entende e te responde.</p>
             </li>
             <li>
               <span>2</span>
-              <strong>Combinamos o serviço</strong>
-              <p>Valor e prazo claros. Sem surpresa na hora de pagar.</p>
+              <h3>Receba o orçamento e aprove a arte</h3>
+              <p>Combinamos o material e você confirma antes de imprimir.</p>
             </li>
             <li>
               <span>3</span>
-              <strong>Buscamos ou consertamos</strong>
-              <p>Guincho 24h na rua. Reparo na oficina, no Pilarzinho.</p>
+              <h3>Retire seu material pronto</h3>
+              <p>É só passar na gráfica no Santo Antônio e levar embora.</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <section class="place" id="onde">
-        <div class="wrap place__grid">
+      <section class="section section--tint" id="local">
+        <div class="wrap place">
           <div>
-            <p class="kicker">Onde estamos</p>
-            <h2 class="section-title">Rua Humberto de Campos, 884 — fundos</h2>
-            <p class="place__addr">Pilarzinho, Curitiba — PR · CEP 82120-410</p>
-            <dl class="hours">
-              <div>
-                <dt>Oficina</dt>
-                <dd>Seg–sex · 9h–12h e 13h30–18h</dd>
-              </div>
-              <div>
-                <dt>Guincho</dt>
-                <dd>24 horas · todos os dias</dd>
-              </div>
-              <div>
-                <dt>WhatsApp</dt>
-                <dd>
-                  <a href="https://wa.me/5541999537491" target="_blank" rel="noopener noreferrer"
-                    >(41) 99953-7491</a
-                  >
-                </dd>
-              </div>
-              <div>
-                <dt>E-mail</dt>
-                <dd>
-                  <a href="mailto:oficinalaurindo@gmail.com">oficinalaurindo@gmail.com</a>
-                </dd>
-              </div>
-            </dl>
+            <p class="kicker">Santo Antônio · Porto Alegre</p>
+            <h2>Localização e horário</h2>
+            <p class="place__addr">
+              R. Padre Antônio Vieira, 370<br />
+              Santo Antônio, Porto Alegre - RS<br />
+              CEP 90640-060
+            </p>
+            <p class="hours">
+              <strong>Horário:</strong> [PREENCHER]
+            </p>
             <a
               class="btn btn--solid"
-              href="https://www.google.com/maps/search/?api=1&query=LAURINDO+OFICINA+MEC%C3%82NICA+CURITIBA+Rua+Humberto+de+Campos+884"
+              href="https://www.google.com/maps/search/?api=1&query=R.%20Padre%20Ant%C3%B4nio%20Vieira%2C%20370%20-%20Santo%20Ant%C3%B4nio%2C%20Porto%20Alegre%20-%20RS%2C%2090640-060"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Abrir no Maps
+              Como chegar
             </a>
           </div>
           <div class="map">
             <iframe
-              title="Mapa da Laurindo Oficina Mecânica no Pilarzinho"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=-49.2921%2C-25.4012%2C-49.2721%2C-25.3812&amp;layer=mapnik&amp;marker=-25.391195%2C-49.282064"
+              title="Mapa da Gráfica Direta no Santo Antônio, Porto Alegre"
+              src="https://maps.google.com/maps?q=R.%20Padre%20Ant%C3%B4nio%20Vieira%2C%20370%20-%20Santo%20Ant%C3%B4nio%2C%20Porto%20Alegre%20-%20RS%2C%2090640-060&amp;z=16&amp;output=embed"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
             ></iframe>
           </div>
+        </div>
+      </section>
+
+      <section class="cta-band" id="contato">
+        <div class="wrap">
+          <h2>Tem um material para imprimir? Fala com a gente.</h2>
+          <a
+            class="btn btn--wa btn--lg"
+            href="https://wa.me/5551993654344?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pedir orçamento no WhatsApp
+          </a>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="wrap footer__inner">
-        <a class="brand brand--footer" href="#topo">
-          <img class="brand__mark" src="./assets/logo-mark.svg" alt="" width="44" height="44" />
-          <span class="brand__text">
-            <strong>LAURINDO</strong>
-            <span>Oficina Mecânica</span>
-          </span>
-        </a>
-        <p>Guincho 24h e reparo de carros · Pilarzinho, Curitiba</p>
-        <p class="footer__copy">Laurindo Oficina Mecânica</p>
+      <div class="wrap footer__grid">
+        <div>
+          <p class="footer__name">Gráfica Direta</p>
+          <p>R. Padre Antônio Vieira, 370<br />Santo Antônio, Porto Alegre - RS, 90640-060</p>
+        </div>
+        <div>
+          <p>
+            WhatsApp:
+            <a
+              href="https://wa.me/5551993654344?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
+              target="_blank"
+              rel="noopener noreferrer"
+              >(51) 99365-4344</a
+            >
+          </p>
+          <p>Instagram: [PREENCHER]</p>
+        </div>
       </div>
     </footer>
 
     <a
       class="float-wa"
-      href="https://wa.me/5541999537491?text=Ol%C3%A1%2C%20Laurindo%21%20Preciso%20de%20atendimento."
+      href="https://wa.me/5551993654344?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento."
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Abrir WhatsApp"
+      aria-label="Pedir orçamento no WhatsApp"
     >
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path
